@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NGO Registration - FoodBridge</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Page made by: Washim -->
+
+  <!-- navigation bar (same on every page) -->
+  <div class="navbar">
+    <a class="logo" href="index.html">FoodBridge</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="donor-register.html">Donor Register</a></li>
+      <li><a href="donate-food.html">Donate Food</a></li>
+      <li><a href="ngo-register.html">NGO Register</a></li>
+      <li><a href="surplus-food.html">Surplus Food</a></li>
+      <li><a href="pickup-request.html">Pickup Request</a></li>
+      <li><a href="tracking.html">Tracking</a></li>
+      <li><a href="food-safety.html">Food Safety</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <div class="container">
+    <img class="page-image" src="images/ngo.svg" alt="People helping together">
+    <h1>NGO Registration</h1>
+    <p>NGOs and food distribution groups can register here to receive food donations.</p>
+
+    <div class="form-box">
+      <form action="#" method="post">
+
+        <label for="ngo-name">NGO Name</label>
+        <input type="text" id="ngo-name" name="ngo-name" required>
+
+        <label for="reg-number">Registration Number</label>
+        <input type="text" id="reg-number" name="reg-number">
+
+        <label for="person">Contact Person</label>
+        <input type="text" id="person" name="person" required>
+
+        <label for="ngo-phone">Phone Number</label>
+        <input type="tel" id="ngo-phone" name="ngo-phone" required>
+
+        <label for="ngo-email">Email</label>
+        <input type="email" id="ngo-email" name="ngo-email" required>
+
+        <label for="ngo-address">Address</label>
+        <textarea id="ngo-address" name="ngo-address" rows="4"></textarea>
+
+        <label for="area">Areas Covered for Food Collection</label>
+        <input type="text" id="area" name="area" placeholder="Example: Near Main Road, Bus Stand">
+
+        <label for="people">Number of People Served in a Day (approx.)</label>
+        <input type="number" id="people" name="people" min="1">
+
+        <label>Do you have a vehicle for pickup?</label>
+        <input type="radio" id="vehicle-yes" name="vehicle" value="yes"> Yes
+        <input type="radio" id="vehicle-no" name="vehicle" value="no"> No
+
+        <label for="about">About Your NGO</label>
+        <textarea id="about" name="about" rows="4" placeholder="Write a few lines about your work"></textarea>
+
+        <label for="ngo-password">Password</label>
+        <input type="password" id="ngo-password" name="ngo-password" required>
+
+        <button type="submit" class="button">Register NGO</button>
+      </form>
+    </div>
+
+    <p class="note">
+      This form is only a design. The data is not saved and the login does not work.
+    </p>
+  </div>
+  <!-- footer (same on every page) -->
+  <div class="footer">
+    <p>FoodBridge - OJT Project (HTML and CSS prototype)</p>
+    <p>Forms do not save data and all food details are sample data.</p>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pickup Request - FoodBridge</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Page made by: Sahil -->
+
+  <!-- navigation bar (same on every page) -->
+  <div class="navbar">
+    <a class="logo" href="index.html">FoodBridge</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="donor-register.html">Donor Register</a></li>
+      <li><a href="donate-food.html">Donate Food</a></li>
+      <li><a href="ngo-register.html">NGO Register</a></li>
+      <li><a href="surplus-food.html">Surplus Food</a></li>
+      <li><a href="pickup-request.html">Pickup Request</a></li>
+      <li><a href="tracking.html">Tracking</a></li>
+      <li><a href="food-safety.html">Food Safety</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <div class="container">
+    <img class="page-image" src="images/tracking.svg" alt="Steps of donation tracking">
+    <h1>Food Pickup Request</h1>
+    <p>NGOs can use this form to request pickup of food listed on the Surplus Food page.</p>
+
+    <div class="form-box">
+      <form action="#" method="post">
+
+        <label for="req-ngo">NGO Name</label>
+        <input type="text" id="req-ngo" name="req-ngo" required>
+
+        <label for="req-person">Person Who Will Collect the Food</label>
+        <input type="text" id="req-person" name="req-person" required>
+
+        <label for="req-phone">Phone Number</label>
+        <input type="tel" id="req-phone" name="req-phone" required>
+
+        <label for="req-food">Select Food</label>
+        <select id="req-food" name="req-food">
+          <option>Vegetable Biryani - Sample Restaurant</option>
+          <option>Chapati and Dal - Sample College Hostel Mess</option>
+          <option>Chicken Fried Rice - Sample Hotel</option>
+          <option>Bread and Buns - Sample Bakery</option>
+        </select>
+
+        <label for="req-time">Expected Pickup Time</label>
+        <input type="time" id="req-time" name="req-time" required>
+
+        <label for="req-vehicle">Vehicle Available</label>
+        <select id="req-vehicle" name="req-vehicle">
+          <option>Yes - Two wheeler</option>
+          <option>Yes - Four wheeler</option>
+          <option>No - Need help with transport</option>
+        </select>
+
+        <label for="req-message">Message for the Donor</label>
+        <textarea id="req-message" name="req-message" rows="4"></textarea>
+
+        <button type="submit" class="button">Send Request</button>
+      </form>
+    </div>
+
+    <p class="note">
+      This form is only a design. The request is not sent to any donor.
+      You can see how a request would look on the <a href="tracking.html">Tracking</a> page.
+    </p>
+  </div>
+  <!-- footer (same on every page) -->
+  <div class="footer">
+    <p>FoodBridge - OJT Project (HTML and CSS prototype)</p>
+    <p>Forms do not save data and all food details are sample data.</p>
+  </div>
+
+</body>
+</html>

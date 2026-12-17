@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donation Tracking - FoodBridge</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Page made by: Sahil -->
+
+  <!-- navigation bar (same on every page) -->
+  <div class="navbar">
+    <a class="logo" href="index.html">FoodBridge</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="donor-register.html">Donor Register</a></li>
+      <li><a href="donate-food.html">Donate Food</a></li>
+      <li><a href="ngo-register.html">NGO Register</a></li>
+      <li><a href="surplus-food.html">Surplus Food</a></li>
+      <li><a href="pickup-request.html">Pickup Request</a></li>
+      <li><a href="tracking.html">Tracking</a></li>
+      <li><a href="food-safety.html">Food Safety</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <div class="container">
+    <img class="page-image" src="images/tracking.svg" alt="Steps of donation tracking">
+    <h1>Donation Tracking</h1>
+    <p>This page shows the status of food donations from start to end.</p>
+
+    <p class="note">Sample data: the names and details below are examples only.</p>
+
+    <h2>Status Stages</h2>
+    <p>
+      <span class="status listed">Listed</span>
+      <span class="status requested">Requested</span>
+      <span class="status approved">Approved</span>
+      <span class="status collected">Collected</span>
+      <span class="status delivered">Delivered</span>
+      <span class="status expired">Expired</span>
+    </p>
+
+    <h2>Donation Records</h2>
+    <table>
+      <tr>
+        <th>ID</th>
+        <th>Food</th>
+        <th>Donor</th>
+        <th>NGO</th>
+        <th>Status</th>
+      </tr>
+      <tr>
+        <td>001</td>
+        <td>Vegetable Biryani</td>
+        <td>Sample Restaurant</td>
+        <td>Sample NGO 1</td>
+        <td><span class="status delivered">Delivered</span></td>
+      </tr>
+      <tr>
+        <td>002</td>
+        <td>Chapati and Dal</td>
+        <td>Sample College Hostel</td>
+        <td>Sample NGO 2</td>
+        <td><span class="status collected">Collected</span></td>
+      </tr>
+      <tr>
+        <td>003</td>
+        <td>Chicken Fried Rice</td>
+        <td>Sample Hotel</td>
+        <td>Sample NGO 1</td>
+        <td><span class="status approved">Approved</span></td>
+      </tr>
+      <tr>
+        <td>004</td>
+        <td>Bread and Buns</td>
+        <td>Sample Bakery</td>
+        <td>-</td>
+        <td><span class="status listed">Listed</span></td>
+      </tr>
+      <tr>
+        <td>005</td>
+        <td>Fried Rice</td>
+        <td>Sample Canteen</td>
+        <td>-</td>
+        <td><span class="status expired">Expired</span></td>
+      </tr>
+    </table>
+
+    <p class="note">
+      In a real website the status would change automatically. In our HTML and CSS
+      prototype we are only showing how the tracking page would look.
+    </p>
+  </div>
+  <!-- footer (same on every page) -->
+  <div class="footer">
+    <p>FoodBridge - OJT Project (HTML and CSS prototype)</p>
+    <p>Forms do not save data and all food details are sample data.</p>
+  </div>
+
+</body>
+</html>

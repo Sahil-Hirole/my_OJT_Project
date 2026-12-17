@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - FoodBridge</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Page made by: Suraj (Home page and navigation bar) -->
+
+  <!-- navigation bar (same on every page) -->
+  <div class="navbar">
+    <a class="logo" href="index.html">FoodBridge</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="donor-register.html">Donor Register</a></li>
+      <li><a href="donate-food.html">Donate Food</a></li>
+      <li><a href="ngo-register.html">NGO Register</a></li>
+      <li><a href="surplus-food.html">Surplus Food</a></li>
+      <li><a href="pickup-request.html">Pickup Request</a></li>
+      <li><a href="tracking.html">Tracking</a></li>
+      <li><a href="food-safety.html">Food Safety</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- main banner -->
+  <div class="banner">
+    <h1>FoodBridge</h1>
+    <p>Connecting people who have extra food with NGOs who can give it to those in need.</p>
+    <a class="button" href="donate-food.html">Donate Food</a>
+    <a class="button button-light" href="surplus-food.html">See Available Food</a>
+    <br>
+    <img class="banner-image" src="images/hero.svg" alt="Plate of food with a heart in the middle">
+  </div>
+
+  <div class="container">
+
+    <!-- problem section -->
+    <h2>The Problem</h2>
+    <p>
+      Restaurants, hotels, hostels, canteens and function halls sometimes have food left over.
+      This food can get wasted when donors do not know which NGO to contact, and NGOs do not
+      know where extra food is available. Food safety and pickup time are also important.
+    </p>
+    <p>
+      FoodBridge is our idea of a simple website where donors can post food details and
+      NGOs can request a pickup.
+    </p>
+
+    <!-- who uses the website -->
+    <h2>Who Can Use FoodBridge?</h2>
+    <div class="row">
+      <div class="box">
+        <img src="images/donor.svg" alt="Restaurant building">
+        <h3>Food Donors</h3>
+        <p>Restaurants, hotels, hostels, canteens and event organisers can register and add details of extra food.</p>
+        <a href="donor-register.html">Donor Registration</a>
+      </div>
+      <div class="box">
+        <img src="images/ngo.svg" alt="People helping together">
+        <h3>NGOs</h3>
+        <p>NGOs can register, see the available food and send a pickup request.</p>
+        <a href="ngo-register.html">NGO Registration</a>
+      </div>
+      <div class="box">
+        <img src="images/tracking.svg" alt="Steps of donation tracking">
+        <h3>Tracking</h3>
+        <p>The status of each donation can be seen on the tracking page.</p>
+        <a href="tracking.html">Donation Tracking</a>
+      </div>
+    </div>
+
+    <!-- how it works -->
+    <h2>How It Works</h2>
+    <ol class="steps">
+      <li>A donor has extra food and fills the donation form.</li>
+      <li>The food details are shown to registered NGOs.</li>
+      <li>An NGO checks the details and sends a pickup request.</li>
+      <li>The donor approves the request.</li>
+      <li>The NGO collects the food before the pickup deadline.</li>
+      <li>The donation status is updated to Collected and Delivered.</li>
+    </ol>
+
+    <p class="note">
+      Note: This is a front-end prototype made with only HTML and CSS.
+      It cannot save data or send real requests. A database and backend
+      would be needed for that in the future.
+    </p>
+
+  </div>
+  <!-- footer (same on every page) -->
+  <div class="footer">
+    <p>FoodBridge - OJT Project (HTML and CSS prototype)</p>
+    <p>Forms do not save data and all food details are sample data.</p>
+  </div>
+
+</body>
+</html>

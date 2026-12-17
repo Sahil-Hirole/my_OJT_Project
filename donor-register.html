@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donor Registration - FoodBridge</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Page made by: Sharique -->
+
+  <!-- navigation bar (same on every page) -->
+  <div class="navbar">
+    <a class="logo" href="index.html">FoodBridge</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="donor-register.html">Donor Register</a></li>
+      <li><a href="donate-food.html">Donate Food</a></li>
+      <li><a href="ngo-register.html">NGO Register</a></li>
+      <li><a href="surplus-food.html">Surplus Food</a></li>
+      <li><a href="pickup-request.html">Pickup Request</a></li>
+      <li><a href="tracking.html">Tracking</a></li>
+      <li><a href="food-safety.html">Food Safety</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+
+  <div class="container">
+    <img class="page-image" src="images/donor.svg" alt="Restaurant building">
+    <h1>Donor Registration</h1>
+    <p>Restaurants, hotels, hostels, canteens and event organisers can fill this form to register.</p>
+
+    <div class="form-box">
+      <form action="#" method="post">
+
+        <label for="donor-name">Name of Restaurant / Hostel / Organisation</label>
+        <input type="text" id="donor-name" name="donor-name" placeholder="Enter name" required>
+
+        <label for="donor-type">Type of Donor</label>
+        <select id="donor-type" name="donor-type">
+          <option>Restaurant</option>
+          <option>Hotel</option>
+          <option>College Hostel</option>
+          <option>Canteen</option>
+          <option>Event / Function Organiser</option>
+          <option>Catering Business</option>
+        </select>
+
+        <label for="contact-person">Contact Person</label>
+        <input type="text" id="contact-person" name="contact-person" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" placeholder="10 digit number" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+
+        <label for="address">Address</label>
+        <textarea id="address" name="address" rows="4" placeholder="Enter full address"></textarea>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required>
+
+        <button type="submit" class="button">Register</button>
+      </form>
+    </div>
+
+    <p class="note">
+      This form is only a design. The data is not saved and nobody can really log in.
+    </p>
+    <p>Already registered? Go to <a href="donate-food.html">Donate Food</a>.</p>
+  </div>
+  <!-- footer (same on every page) -->
+  <div class="footer">
+    <p>FoodBridge - OJT Project (HTML and CSS prototype)</p>
+    <p>Forms do not save data and all food details are sample data.</p>
+  </div>
+
+</body>
+</html>
